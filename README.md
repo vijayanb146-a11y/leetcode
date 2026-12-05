@@ -240,6 +240,7 @@ Short time goal: To master DSA
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vijayanb146-a11y/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/vijayanb146-a11y/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/vijayanb146-a11y/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vijayanb146-a11y/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -306,4 +307,8 @@ Short time goal: To master DSA
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/vijayanb146-a11y/leetcode/tree/master/0075-sort-colors) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/vijayanb146-a11y/leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
