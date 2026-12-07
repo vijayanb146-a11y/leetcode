@@ -245,6 +245,7 @@ Short time goal: To master DSA
 | [0015-3sum](https://github.com/vijayanb146-a11y/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vijayanb146-a11y/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vijayanb146-a11y/leetcode/tree/master/0027-remove-element) |
+| [0053-maximum-subarray](https://github.com/vijayanb146-a11y/leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/vijayanb146-a11y/leetcode/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vijayanb146-a11y/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/vijayanb146-a11y/leetcode/tree/master/0169-majority-element) |
@@ -329,6 +330,7 @@ Short time goal: To master DSA
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vijayanb146-a11y/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vijayanb146-a11y/leetcode/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -338,4 +340,8 @@ Short time goal: To master DSA
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vijayanb146-a11y/leetcode/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/vijayanb146-a11y/leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
