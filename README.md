@@ -245,6 +245,7 @@ Short time goal: To master DSA
 | [0015-3sum](https://github.com/vijayanb146-a11y/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vijayanb146-a11y/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vijayanb146-a11y/leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/vijayanb146-a11y/leetcode/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/vijayanb146-a11y/leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/vijayanb146-a11y/leetcode/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/vijayanb146-a11y/leetcode/tree/master/0152-maximum-product-subarray) |
@@ -267,6 +268,7 @@ Short time goal: To master DSA
 | [0015-3sum](https://github.com/vijayanb146-a11y/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vijayanb146-a11y/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vijayanb146-a11y/leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/vijayanb146-a11y/leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/vijayanb146-a11y/leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/vijayanb146-a11y/leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vijayanb146-a11y/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
